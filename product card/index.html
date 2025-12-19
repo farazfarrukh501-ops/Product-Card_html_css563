@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productcard</title>
+    <style>
+        body{
+            /* background-color: rgb(19, 18, 18); */
+            background-color: rgb(116, 116, 116);
+            /* background-color:  rgb(23, 2, 58); */
+            /* color: #7cf03d; */
+            color: bisque;
+        }
+
+        .productcard{
+            height: 660px;
+            /* background-color: rgb(23, 2, 58); */
+            background-color:  rgb(116, 116, 116);
+            width: 430px;
+            /* margin-top: 12px; */
+            align-content: center;
+            /* align-items: center; */
+            border-radius: 10px ;
+            box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.5);
+
+        }
+        .productcard img{
+            height: 250px;
+            width: 250px;
+            /* margin-left: 110px; */
+            border-radius: 12px;
+            transition: 0.4s;
+        }
+
+        .productcard img:hover{
+            transform: scale(1.2);
+            background-color: aqua;
+
+        }
+        .productcard h1{
+            /* text-align: center; */
+            font-size: 2rem;
+        }
+        .pricetag{
+            text-decoration: none;
+            color: bisque;
+            font-weight: bolder;
+            
+        }
+        button{
+            padding: 12px 24px;
+            font-weight: bold;
+            background: none;
+            border: none;
+            background-color: bisque;
+            color: rgb(116, 116, 116 ) ;
+            border-radius: 08px;
+            transition: 0.3s;
+            
+        }
+        /* .getitnow a{
+            text-decoration: none;
+            color:  rgb(116, 116, 116);
+        } */
+        button:hover{
+            background-color:  rgb(116, 116, 116);
+            color: bisque;
+            border: 1px solid bisque;
+
+        }
+        /* .btntxt{
+            text-decoration: none;
+            color: rgb(116, 116, 116 ) ;
+
+        } */
+    </style>
+</head>
+<body>
+    <center>
+    <div class="productcard">
+        
+        <img src="./assets/portrait-of-illuminated-laptop.jpg " alt="productimage"hieght="100">
+        
+        <h1>Laptop</h1>
+        <a class="pricetag" href="https://www.google.com/search?q=599.99+dollars+in+rupees&oq=599.99&gs_lcrp=EgZjaHJvbWUqBwgBEAAYgAQyCQgAEEUYORiABDIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDc3NzRqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8">$599.99</a>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam odio dicta officiis repudiandae.</p>
+        <button >Get it now </button>
+        </center>
+    </div>
+</body>
+</html>
